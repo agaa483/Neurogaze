@@ -27,3 +27,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Model
+__pycache__
+model/artifacts
+model/data/
