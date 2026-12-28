@@ -37,5 +37,25 @@ training and testing. Splitting by row instead would let the model recognise peo
 has already seen and inflate the score. It reports results per participant, next to the
 LSTM alone and always guessing the larger group.
 
-The pipeline has only been run on synthetic recordings so far, so there is no accuracy
-to report yet.
+## Trying it on synthetic data
+
+No recordings are included here. To see the whole pipeline run, generate made-up ones:
+
+```bash
+python make_synthetic_data.py
+python train.py --recordings synthetic_data --participants synthetic_data/Participants.csv
+```
+
+This creates 60 synthetic participants, 30 per group. The groups differ in how often
+they look at the face and how long they fixate, with overlap between them. Those
+differences are assumptions written into `make_synthetic_data.py`.
+
+| Synthetic data, 60 participants | Accuracy | AUC |
+| --- | --- | --- |
+| LSTM and XGBoost | 70% | 0.75 |
+| LSTM alone | 73% | 0.78 |
+| Always guessing one group | 50% | 0.50 |
+
+These numbers only show that the code can find a pattern that was put there. They say
+nothing about how well it would detect autism. It has not been trained on real
+recordings yet.
