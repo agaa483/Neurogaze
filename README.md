@@ -8,10 +8,6 @@ the typically developing group in its training data.
 **Health & Wellness Track Winner, Duke AI Hackathon 2025** ·
 [Devpost](https://devpost.com/software/neurogaze-fgeyj4)
 
-> [!IMPORTANT]
-> NeuroGaze is a hackathon prototype, not a medical device. It has not been
-> clinically validated and cannot diagnose autism or rule it out. See
-> [Limitations](#limitations).
 
 ## Why
 
