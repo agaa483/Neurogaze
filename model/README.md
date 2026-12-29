@@ -39,11 +39,11 @@ LSTM alone and always guessing the larger group.
 
 ## Trying it on synthetic data
 
-No recordings are included here. To see the whole pipeline run, generate made-up ones:
+The recordings in `data/` are made up, not real. To regenerate them and run the pipeline:
 
 ```bash
 python make_synthetic_data.py
-python train.py --recordings synthetic_data --participants synthetic_data/Participants.csv
+python train.py --recordings data --participants data/Participants.csv
 ```
 
 This creates 60 synthetic participants, 30 per group. The groups differ in how often

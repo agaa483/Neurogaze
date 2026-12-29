@@ -93,7 +93,7 @@ def make_recording(rng, participant, person):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default="synthetic_data")
+    parser.add_argument("--output", default="data")
     parser.add_argument("--people", type=int, default=60)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
@@ -116,7 +116,7 @@ def main():
         for row in people.itertuples()
     ]
     for start in range(0, args.people, PEOPLE_PER_FILE):
-        path = folder / f"synthetic_{start // PEOPLE_PER_FILE + 1:02d}.csv"
+        path = folder / f"recording_{start // PEOPLE_PER_FILE + 1:02d}.csv"
         group = pd.concat(recordings[start : start + PEOPLE_PER_FILE])
         group.to_csv(path, index=False, na_rep="-")
     people.to_csv(folder / "Participants.csv", index=False)
