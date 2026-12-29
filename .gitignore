@@ -31,4 +31,3 @@ dist-ssr
 # Model
 __pycache__
 model/artifacts
-model/synthetic_data
